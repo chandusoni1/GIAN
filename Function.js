@@ -5,9 +5,17 @@ function printname(name) {
 }
 printname(prompt("enter your name"));
 
-
 // function syntax
-function name(params) {
-  
+function name(params) {}
+//name(".....") // function call-> without calling function ,function not take memory and also it is not executed
+
+// addtion of two numbers
+function add(a, b) {
+  let c = 0;
+  c = a + b;
+  console.log(c);
 }
-//name(".....") // function call-> without calling function ,function not take memory and also it is not executed  
+add(
+  (a = parseInt(prompt("enter any digit"))),
+  (b = parseInt(prompt("enter any digit"))),
+);
